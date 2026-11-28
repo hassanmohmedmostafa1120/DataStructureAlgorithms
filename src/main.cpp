@@ -12,7 +12,6 @@ void mySwap(int &a, int &b) {
     b = temp;
 }
 
-// ---------- Array algorithms ----------
 
 void selectionSort(int arr[], int size) {
     for (int i = 0; i < size - 1; i++) {
@@ -99,7 +98,6 @@ int binarySearch(int arr[], int size, int target) {
     return -1;
 }
 
-// ---------- Linked list algorithms ----------
 
 void selectionSort(Node* head) {
     for (Node* i = head; i != NULL; i = i->next) {
@@ -124,7 +122,6 @@ void bubbleSort(Node* head) {
                 swapped = true;
             }
         }
-        // the largest value is now in place, so shrink the range
         Node* cur = head;
         while (cur != NULL && cur->next != end)
             cur = cur->next;
@@ -132,7 +129,6 @@ void bubbleSort(Node* head) {
     }
 }
 
-// finds the middle node between start and end (end is not included)
 Node* getMiddle(Node* start, Node* end) {
     Node* slow = start;
     Node* fast = start;
@@ -193,6 +189,7 @@ void deleteList(Node* &head) {
 
 
 int main() {
+    // TEST ALGORITHMS
     int arr[8] = {64, 25, 12, 22, 11, 90, 5, 25};
     int size = 8;
 
